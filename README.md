@@ -1,2 +1,2 @@
 # reciprocating-machines-
-This lessons teach us about the reciprocating machines that is to be teached for 1st year students
+This lessons gives an idea about the reciprocating machines teaching for teacher of 1st year students
